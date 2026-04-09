@@ -1,0 +1,36 @@
+# OS
+.DS_Store
+
+# Editors / IDE
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Node modules (repo-level tooling)
+node_modules/
+
+# Common build/cache artifacts
+coverage/
+.tmp/
+.cache/
+
+# React/Vite app artifacts
+apps/web/node_modules/
+apps/web/dist/
+apps/web/dist-ssr/
+apps/web/.vite/
+apps/web/.eslintcache
+apps/web/*.local
+
+# Spring Boot / JVM artifacts
+apps/api/target/
+apps/api/build/
